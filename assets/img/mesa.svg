@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" role="img" aria-labelledby="t"><title id="t">Illustrated Texas Hill Country sunset with layered hills and a windmill</title>
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c66a"/><stop offset=".6" stop-color="#ee9a5a"/><stop offset="1" stop-color="#d9765c"/></linearGradient></defs>
+<rect width="1440" height="420" fill="url(#s)"/>
+<circle cx="980" cy="250" r="110" fill="#fbe3a2"/>
+<path d="M0 300 C200 240 360 270 520 250 S900 200 1080 240 1340 230 1440 220 V420 H0Z" fill="#8a4b3a"/>
+<path d="M0 340 C240 300 420 330 640 310 S1040 290 1240 320 1440 300 1440 300 V420 H0Z" fill="#5b3024"/>
+<path d="M0 380 C300 360 600 385 900 370 S1300 360 1440 370 V420 H0Z" fill="#2a1a12"/>
+<g stroke="#2a1a12" stroke-width="5" fill="none"><path d="M300 330 L318 200 L336 330 M306 290 h24 M312 245 h12"/></g>
+<g fill="#2a1a12" transform="translate(318 196)"><path d="M0 0 L-34 -10 L-30 0Z M0 0 L10 -34 L0 -30Z M0 0 L34 10 L30 0Z M0 0 L-10 34 L0 30Z"/><circle r="6"/></g>
+</svg>
