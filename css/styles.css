@@ -140,3 +140,13 @@ address{font-size:1.25rem;margin:1rem 0}
   .stats-grid{grid-template-columns:1fr}
   .stat{border-left:0;border-top:1px dashed rgba(251,244,234,.3)}
 }
+.inside{background:var(--bg2)}
+.in-grid{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:2rem;align-items:center}
+.in-photo{margin:0}
+.in-photo img{border:2px solid var(--saddle);box-shadow:8px 8px 0 var(--turq);aspect-ratio:9/14;object-fit:cover;width:100%}
+.in-copy{text-align:center}
+.in-copy p{color:var(--muted);font-size:1.15rem}
+.ww-q{margin:1.5rem 0 0;border-left:4px solid var(--sun);padding-left:1rem}
+.ww-q p{font-family:var(--font-display);font-size:1.5rem;color:#fff}
+.ww-q footer{font-size:.9rem;color:var(--muted)}
+@media (max-width:880px){.in-grid{grid-template-columns:1fr 1fr}.in-copy{grid-column:1/-1;order:-1}}
